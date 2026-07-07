@@ -48,11 +48,10 @@ This project was developed as part of the **upskill Campus Industrial Internship
 
 ```
 upskillCampus/
-│── src/
-│── templates/
-│── static/
 │── database/
-│── screenshots/
+├── attendance.sql 
+├── sample_data.sql 
+├── schema.sql 
 │── report/
 │── README.md
 │── requirements.txt
